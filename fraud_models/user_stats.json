@@ -1,0 +1,518 @@
+{
+  "user1000": {
+    "avg_amount": 2488.37,
+    "std_amount": 1498.97,
+    "transaction_count": 74,
+    "total_amount": 184139.44
+  },
+  "user1001": {
+    "avg_amount": 2088.69,
+    "std_amount": 1614.52,
+    "transaction_count": 35,
+    "total_amount": 73104.29
+  },
+  "user1003": {
+    "avg_amount": 2612.9,
+    "std_amount": 1472.27,
+    "transaction_count": 118,
+    "total_amount": 308322.16
+  },
+  "user1004": {
+    "avg_amount": 2457.22,
+    "std_amount": 1469.61,
+    "transaction_count": 63,
+    "total_amount": 154804.77
+  },
+  "user1005": {
+    "avg_amount": 2376.6,
+    "std_amount": 1350.96,
+    "transaction_count": 86,
+    "total_amount": 204387.31
+  },
+  "user1006": {
+    "avg_amount": 1937.03,
+    "std_amount": 1469.53,
+    "transaction_count": 34,
+    "total_amount": 65859.15
+  },
+  "user1007": {
+    "avg_amount": 2347.2,
+    "std_amount": 1516.78,
+    "transaction_count": 51,
+    "total_amount": 119707.09
+  },
+  "user1008": {
+    "avg_amount": 2378.49,
+    "std_amount": 1371.64,
+    "transaction_count": 116,
+    "total_amount": 275905.3
+  },
+  "user1009": {
+    "avg_amount": 2419.91,
+    "std_amount": 1262.84,
+    "transaction_count": 46,
+    "total_amount": 111315.9
+  },
+  "user1010": {
+    "avg_amount": 2649.31,
+    "std_amount": 1404.2,
+    "transaction_count": 71,
+    "total_amount": 188101.01
+  },
+  "user1011": {
+    "avg_amount": 2400.66,
+    "std_amount": 1422.14,
+    "transaction_count": 153,
+    "total_amount": 367301.54
+  },
+  "user1012": {
+    "avg_amount": 2468.41,
+    "std_amount": 1552.33,
+    "transaction_count": 78,
+    "total_amount": 192536.06
+  },
+  "user1013": {
+    "avg_amount": 2429.51,
+    "std_amount": 1345.63,
+    "transaction_count": 95,
+    "total_amount": 230803.16
+  },
+  "user1014": {
+    "avg_amount": 2511.76,
+    "std_amount": 1517.92,
+    "transaction_count": 165,
+    "total_amount": 414440.68
+  },
+  "user1015": {
+    "avg_amount": 2191.74,
+    "std_amount": 1294.86,
+    "transaction_count": 35,
+    "total_amount": 76710.89
+  },
+  "user1017": {
+    "avg_amount": 2269.75,
+    "std_amount": 1415.01,
+    "transaction_count": 111,
+    "total_amount": 251942.33
+  },
+  "user1018": {
+    "avg_amount": 2392.58,
+    "std_amount": 1311.57,
+    "transaction_count": 48,
+    "total_amount": 114843.66
+  },
+  "user1019": {
+    "avg_amount": 2568.7,
+    "std_amount": 1284.54,
+    "transaction_count": 133,
+    "total_amount": 341636.56
+  },
+  "user1020": {
+    "avg_amount": 2438.83,
+    "std_amount": 1466.79,
+    "transaction_count": 238,
+    "total_amount": 580442.64
+  },
+  "user1021": {
+    "avg_amount": 2576.92,
+    "std_amount": 1243.19,
+    "transaction_count": 43,
+    "total_amount": 110807.58
+  },
+  "user1022": {
+    "avg_amount": 2383.38,
+    "std_amount": 1494.68,
+    "transaction_count": 44,
+    "total_amount": 104868.73
+  },
+  "user1024": {
+    "avg_amount": 2344.74,
+    "std_amount": 1558.42,
+    "transaction_count": 45,
+    "total_amount": 105513.29
+  },
+  "user1025": {
+    "avg_amount": 2686.48,
+    "std_amount": 1353.77,
+    "transaction_count": 79,
+    "total_amount": 212232.28
+  },
+  "user1026": {
+    "avg_amount": 2293.53,
+    "std_amount": 1112.7,
+    "transaction_count": 32,
+    "total_amount": 73392.83
+  },
+  "user1027": {
+    "avg_amount": 2503.72,
+    "std_amount": 1452.68,
+    "transaction_count": 180,
+    "total_amount": 450668.95
+  },
+  "user1028": {
+    "avg_amount": 2574.72,
+    "std_amount": 1474.69,
+    "transaction_count": 166,
+    "total_amount": 427403.98
+  },
+  "user1029": {
+    "avg_amount": 2568.1,
+    "std_amount": 1419.88,
+    "transaction_count": 170,
+    "total_amount": 436576.6
+  },
+  "user1031": {
+    "avg_amount": 2491.0,
+    "std_amount": 1543.48,
+    "transaction_count": 120,
+    "total_amount": 298919.84
+  },
+  "user1032": {
+    "avg_amount": 2526.06,
+    "std_amount": 1465.06,
+    "transaction_count": 49,
+    "total_amount": 123777.18
+  },
+  "user1033": {
+    "avg_amount": 2566.45,
+    "std_amount": 1379.39,
+    "transaction_count": 154,
+    "total_amount": 395233.23
+  },
+  "user1034": {
+    "avg_amount": 2573.21,
+    "std_amount": 1334.64,
+    "transaction_count": 153,
+    "total_amount": 393701.36
+  },
+  "user1035": {
+    "avg_amount": 2425.62,
+    "std_amount": 1451.66,
+    "transaction_count": 145,
+    "total_amount": 351715.47
+  },
+  "user1037": {
+    "avg_amount": 2278.26,
+    "std_amount": 1534.31,
+    "transaction_count": 126,
+    "total_amount": 287060.22
+  },
+  "user1038": {
+    "avg_amount": 2244.98,
+    "std_amount": 1314.19,
+    "transaction_count": 36,
+    "total_amount": 80819.37
+  },
+  "user1040": {
+    "avg_amount": 2422.09,
+    "std_amount": 1516.73,
+    "transaction_count": 97,
+    "total_amount": 234942.63
+  },
+  "user1041": {
+    "avg_amount": 2717.37,
+    "std_amount": 1346.26,
+    "transaction_count": 31,
+    "total_amount": 84238.52
+  },
+  "user1043": {
+    "avg_amount": 2335.6,
+    "std_amount": 1452.22,
+    "transaction_count": 132,
+    "total_amount": 308299.56
+  },
+  "user1044": {
+    "avg_amount": 2386.85,
+    "std_amount": 1291.27,
+    "transaction_count": 32,
+    "total_amount": 76379.12
+  },
+  "user1045": {
+    "avg_amount": 2524.18,
+    "std_amount": 1466.83,
+    "transaction_count": 76,
+    "total_amount": 191837.5
+  },
+  "user1046": {
+    "avg_amount": 2606.92,
+    "std_amount": 1409.02,
+    "transaction_count": 117,
+    "total_amount": 305009.14
+  },
+  "user1047": {
+    "avg_amount": 2405.05,
+    "std_amount": 1522.64,
+    "transaction_count": 73,
+    "total_amount": 175568.7
+  },
+  "user1048": {
+    "avg_amount": 2567.69,
+    "std_amount": 1293.47,
+    "transaction_count": 180,
+    "total_amount": 462183.64
+  },
+  "user1049": {
+    "avg_amount": 2727.94,
+    "std_amount": 1506.85,
+    "transaction_count": 45,
+    "total_amount": 122757.18
+  },
+  "user1050": {
+    "avg_amount": 2557.97,
+    "std_amount": 1482.95,
+    "transaction_count": 37,
+    "total_amount": 94644.77
+  },
+  "user1051": {
+    "avg_amount": 2480.55,
+    "std_amount": 1427.97,
+    "transaction_count": 79,
+    "total_amount": 195963.25
+  },
+  "user1053": {
+    "avg_amount": 2412.94,
+    "std_amount": 1361.16,
+    "transaction_count": 42,
+    "total_amount": 101343.44
+  },
+  "user1054": {
+    "avg_amount": 2523.99,
+    "std_amount": 1514.97,
+    "transaction_count": 138,
+    "total_amount": 348310.35
+  },
+  "user1055": {
+    "avg_amount": 2616.4,
+    "std_amount": 1475.0,
+    "transaction_count": 47,
+    "total_amount": 122970.96
+  },
+  "user1057": {
+    "avg_amount": 2821.43,
+    "std_amount": 1421.15,
+    "transaction_count": 39,
+    "total_amount": 110035.67
+  },
+  "user1058": {
+    "avg_amount": 2462.36,
+    "std_amount": 1525.7,
+    "transaction_count": 164,
+    "total_amount": 403826.62
+  },
+  "user1059": {
+    "avg_amount": 2435.53,
+    "std_amount": 1511.36,
+    "transaction_count": 84,
+    "total_amount": 204584.91
+  },
+  "user1063": {
+    "avg_amount": 2550.57,
+    "std_amount": 1337.91,
+    "transaction_count": 75,
+    "total_amount": 191292.75
+  },
+  "user1064": {
+    "avg_amount": 2450.87,
+    "std_amount": 1541.72,
+    "transaction_count": 167,
+    "total_amount": 409294.64
+  },
+  "user1065": {
+    "avg_amount": 2464.55,
+    "std_amount": 1574.81,
+    "transaction_count": 34,
+    "total_amount": 83794.63
+  },
+  "user1067": {
+    "avg_amount": 2610.87,
+    "std_amount": 1337.39,
+    "transaction_count": 42,
+    "total_amount": 109656.61
+  },
+  "user1068": {
+    "avg_amount": 2442.36,
+    "std_amount": 1410.89,
+    "transaction_count": 157,
+    "total_amount": 383450.84
+  },
+  "user1069": {
+    "avg_amount": 2526.57,
+    "std_amount": 1374.75,
+    "transaction_count": 114,
+    "total_amount": 288028.87
+  },
+  "user1070": {
+    "avg_amount": 2308.96,
+    "std_amount": 1367.73,
+    "transaction_count": 71,
+    "total_amount": 163936.46
+  },
+  "user1071": {
+    "avg_amount": 2362.79,
+    "std_amount": 1451.43,
+    "transaction_count": 105,
+    "total_amount": 248092.78
+  },
+  "user1072": {
+    "avg_amount": 2255.25,
+    "std_amount": 1367.09,
+    "transaction_count": 32,
+    "total_amount": 72167.99
+  },
+  "user1073": {
+    "avg_amount": 2568.62,
+    "std_amount": 1564.07,
+    "transaction_count": 36,
+    "total_amount": 92470.42
+  },
+  "user1074": {
+    "avg_amount": 2797.93,
+    "std_amount": 1487.91,
+    "transaction_count": 80,
+    "total_amount": 223834.76
+  },
+  "user1075": {
+    "avg_amount": 2471.57,
+    "std_amount": 1352.01,
+    "transaction_count": 80,
+    "total_amount": 197726.0
+  },
+  "user1076": {
+    "avg_amount": 2256.77,
+    "std_amount": 1466.06,
+    "transaction_count": 61,
+    "total_amount": 137662.95
+  },
+  "user1077": {
+    "avg_amount": 2467.09,
+    "std_amount": 1428.16,
+    "transaction_count": 147,
+    "total_amount": 362661.9
+  },
+  "user1079": {
+    "avg_amount": 2667.46,
+    "std_amount": 1513.3,
+    "transaction_count": 41,
+    "total_amount": 109365.74
+  },
+  "user1080": {
+    "avg_amount": 2775.68,
+    "std_amount": 1478.17,
+    "transaction_count": 121,
+    "total_amount": 335857.02
+  },
+  "user1081": {
+    "avg_amount": 2427.7,
+    "std_amount": 1575.87,
+    "transaction_count": 198,
+    "total_amount": 480685.58
+  },
+  "user1082": {
+    "avg_amount": 2499.46,
+    "std_amount": 1594.54,
+    "transaction_count": 105,
+    "total_amount": 262443.66
+  },
+  "user1083": {
+    "avg_amount": 2473.99,
+    "std_amount": 1426.5,
+    "transaction_count": 81,
+    "total_amount": 200393.44
+  },
+  "user1084": {
+    "avg_amount": 2502.08,
+    "std_amount": 1298.31,
+    "transaction_count": 41,
+    "total_amount": 102585.47
+  },
+  "user1085": {
+    "avg_amount": 2227.66,
+    "std_amount": 1342.55,
+    "transaction_count": 44,
+    "total_amount": 98017.17
+  },
+  "user1086": {
+    "avg_amount": 2377.93,
+    "std_amount": 1531.56,
+    "transaction_count": 36,
+    "total_amount": 85605.49
+  },
+  "user1087": {
+    "avg_amount": 2638.15,
+    "std_amount": 1422.0,
+    "transaction_count": 190,
+    "total_amount": 501249.0
+  },
+  "user1088": {
+    "avg_amount": 2112.59,
+    "std_amount": 1364.9,
+    "transaction_count": 29,
+    "total_amount": 61265.05
+  },
+  "user1089": {
+    "avg_amount": 2535.8,
+    "std_amount": 1430.66,
+    "transaction_count": 104,
+    "total_amount": 263722.93
+  },
+  "user1090": {
+    "avg_amount": 2479.16,
+    "std_amount": 1474.35,
+    "transaction_count": 37,
+    "total_amount": 91728.82
+  },
+  "user1091": {
+    "avg_amount": 2427.34,
+    "std_amount": 1555.72,
+    "transaction_count": 68,
+    "total_amount": 165059.31
+  },
+  "user1092": {
+    "avg_amount": 2699.62,
+    "std_amount": 1413.07,
+    "transaction_count": 98,
+    "total_amount": 264562.45
+  },
+  "user1093": {
+    "avg_amount": 2288.74,
+    "std_amount": 1540.62,
+    "transaction_count": 87,
+    "total_amount": 199120.63
+  },
+  "user1094": {
+    "avg_amount": 2503.14,
+    "std_amount": 1401.6,
+    "transaction_count": 119,
+    "total_amount": 297874.05
+  },
+  "user1095": {
+    "avg_amount": 2286.76,
+    "std_amount": 1471.53,
+    "transaction_count": 80,
+    "total_amount": 182941.06
+  },
+  "user1096": {
+    "avg_amount": 2428.74,
+    "std_amount": 1440.32,
+    "transaction_count": 84,
+    "total_amount": 204014.35
+  },
+  "user1097": {
+    "avg_amount": 2602.36,
+    "std_amount": 1407.73,
+    "transaction_count": 154,
+    "total_amount": 400762.95
+  },
+  "user1098": {
+    "avg_amount": 2351.37,
+    "std_amount": 1461.59,
+    "transaction_count": 110,
+    "total_amount": 258650.42
+  },
+  "user1099": {
+    "avg_amount": 2226.91,
+    "std_amount": 1303.53,
+    "transaction_count": 41,
+    "total_amount": 91303.11
+  }
+}

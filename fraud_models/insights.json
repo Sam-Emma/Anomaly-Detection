@@ -1,0 +1,20 @@
+[
+  {
+    "category": "\u26a0\ufe0f MODERATE ALERT",
+    "insight": "Anomaly rate is 6.5% - above normal baseline",
+    "action": "Monitor closely and review flagged transactions within 24 hours.",
+    "priority": "MEDIUM"
+  },
+  {
+    "category": "\ud83c\udf19 TEMPORAL RISK",
+    "insight": "294 (58.3%) anomalies occur during night hours (10PM-6AM)",
+    "action": "Implement stricter controls for night-time transactions. Consider transaction limits.",
+    "priority": "MEDIUM"
+  },
+  {
+    "category": "\ud83d\uddd3\ufe0f WEEKEND RISK",
+    "insight": "212 (42.1%) anomalies occur during weekends",
+    "action": "Enhanced monitoring during weekends. Consider weekend-specific risk thresholds.",
+    "priority": "MEDIUM"
+  }
+]
